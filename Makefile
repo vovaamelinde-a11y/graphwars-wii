@@ -1,0 +1,1 @@
+boot.dol: main.c ; $(DEVKITPPC)/bin/powerpc-eabi-gcc -O2 -DGEKKO -mrvl -mcpu=750 -meabi -mhard-float -I$(DEVKITPRO)/libogc/include main.c -L$(DEVKITPRO)/libogc/lib/wii -lfat -lwiiuse -lbte -logc -lm -o boot.elf && $(DEVKITPRO)/tools/bin/elf2dol boot.elf boot.dol
